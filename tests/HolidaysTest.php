@@ -56,7 +56,7 @@ class HolidaysTest extends TestCase
         $next = Holidays::next($holidays, '2027-02-27');
 
         $this->assertSame('Independence Day', $next['name']);
-        $this->assertSame(3, $next['daysLeft']);
+        $this->assertSame(2, $next['daysLeft']);
     }
 
     public function test_next_is_null_when_no_holiday_is_left(): void
